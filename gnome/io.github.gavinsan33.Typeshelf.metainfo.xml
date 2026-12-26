@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.gavinsan33.Typeshelf</id>
+  <name>Typeshelf</name>
+  <summary>Practice typing on great literature</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <developer id="io.github.gavinsan33"><name>Gavin Sanders</name></developer>
+  <description>
+    <p>Type through public-domain books page by page, with live speed and accuracy. Import your own EPUBs, and pick up where you left off.</p>
+  </description>
+  <launchable type="desktop-id">io.github.gavinsan33.Typeshelf.desktop</launchable>
+  <url type="homepage">https://github.com/gavinsan33/typeshelf</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.0" date="2026-12-26"/></releases>
+</component>

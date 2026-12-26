@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Typeshelf
+Comment=Practice typing on great literature
+Exec=typeshelf
+Icon=io.github.gavinsan33.Typeshelf
+Terminal=false
+Categories=Education;GTK;GNOME;
+Keywords=typing;touch;books;reading;wpm;
+StartupNotify=true

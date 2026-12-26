@@ -9,3 +9,11 @@ Personal typing-practice site modeled on typelit.io: type through public-domain 
 ## French noun gender coloring
 
 `fr-gender.json` maps French nouns to a gender for the optional gender tint in the typing settings. Gender data is derived from Wiktionary (via [kaikki.org](https://kaikki.org), CC BY-SA) and filtered with [Lexique 3.83](http://www.lexique.org) (CC BY-SA 4.0). Rebuild it with `tools/build_gender.py`.
+
+## GNOME app (Fedora)
+
+`gnome/` holds a native GTK 4 / libadwaita version that uses the same books, covers and gender data. It works offline and keeps its own progress in `~/.local/share/typeshelf`; it does not sync with the website.
+
+- Build: `sudo dnf install rpm-build python3-devel desktop-file-utils appstream`, then `gnome/build-rpm.sh`.
+- Install: `sudo dnf install ./gnome/dist/typeshelf-*.noarch.rpm`.
+- Run without installing: `/usr/bin/python3 gnome/typeshelf.py`. Tests: `python3 gnome/test_core.py`.
